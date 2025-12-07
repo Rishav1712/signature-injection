@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.register-container {
+  display: flex;
+  height: 100vh;
+  background: #fff;
+}
+
+/* Left Purple Section */
+.left-section {
+  width: 50%;
+  background: linear-gradient(135deg, #7a38ff, #a86bff);
+  color: white;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.left-section h1 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 50px;
+  margin-bottom: 15px;
+}
+
+/* Right Form Section */
+.right-section {
+  width: 50%;
+  padding: 60px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right-section h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+  color: #1a1a1a;
+}
+
+.right-section span {
+  color: #7a38ff;
+}
+
+/* Inputs */
+.right-section input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #c9c9c9;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+/* Buttons */
+.register-btn {
+  background: #7a38ff;
+  color: #fff;
+  padding: 14px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background: #5c24d7;
+}
+
+/* Provider Buttons */
+.provider {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.google:hover {
+  background: #f0f0f0;
+}
+
+.microsoft:hover {
+  background: #f0f0f0;
+}
+
+/* Bottom text */
+.bottom-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 15px;
+}
+
+.bottom-text a {
+  color: #7a38ff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.or-divider {
+  text-align: center;
+  margin: 10px 0;
+  font-weight: bold;
+}
